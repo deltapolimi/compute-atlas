@@ -15,10 +15,6 @@ Sources → ETL → Database → REST API → Website
 - **Platform:** REST API and website with search, entity and country pages, and a map.
 - **Rule:** every record has a source and a last-updated date.
 
-## Status
-
-Applications: 25 Oct – 8 Nov 2026 · Kickoff: by 15 Nov · First release: end of March 2027
-
 ## Licence
 
 Code: MIT. Data keeps the licence of its source (e.g. Epoch AI: CC BY; OpenStreetMap: ODbL)
