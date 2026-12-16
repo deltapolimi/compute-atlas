@@ -1,0 +1,128 @@
+provider,region_code,region_name,city,country_code,source_url
+aws,us-east-1,US East (N. Virginia),N. Virginia (area),US,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,us-east-2,US East (Ohio),Ohio (area),US,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,us-west-1,US West (N. California),N. California (area),US,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,us-west-2,US West (Oregon),Oregon (area),US,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,af-south-1,Africa (Cape Town),Cape Town,ZA,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-east-1,Asia Pacific (Hong Kong),Hong Kong,HK,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-south-2,Asia Pacific (Hyderabad),Hyderabad,IN,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-3,Asia Pacific (Jakarta),Jakarta,ID,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-5,Asia Pacific (Malaysia),Malaysia (area),MY,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-4,Asia Pacific (Melbourne),Melbourne,AU,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-south-1,Asia Pacific (Mumbai),Mumbai,IN,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-6,Asia Pacific (New Zealand),New Zealand (area),NZ,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-northeast-3,Asia Pacific (Osaka),Osaka,JP,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-northeast-2,Asia Pacific (Seoul),Seoul,KR,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-1,Asia Pacific (Singapore),Singapore,SG,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-2,Asia Pacific (Sydney),Sydney,AU,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-east-2,Asia Pacific (Taipei),Taipei,TW,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-southeast-7,Asia Pacific (Thailand),Thailand (area),TH,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ap-northeast-1,Asia Pacific (Tokyo),Tokyo,JP,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ca-central-1,Canada (Central),Canada (area),CA,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,ca-west-1,Canada West (Calgary),Calgary,CA,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-central-1,Europe (Frankfurt),Frankfurt,DE,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-west-1,Europe (Ireland),Ireland (area),IE,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-west-2,Europe (London),London,GB,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-south-1,Europe (Milan),Milan,IT,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-west-3,Europe (Paris),Paris,FR,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-south-2,Europe (Spain),Spain (area),ES,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-north-1,Europe (Stockholm),Stockholm,SE,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-central-2,Europe (Zurich),Zurich,CH,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,il-central-1,Israel (Tel Aviv),Tel Aviv,IL,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,mx-central-1,Mexico (Central),Mexico (area),MX,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,me-south-1,Middle East (Bahrain),Bahrain (area),BH,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,me-central-1,Middle East (UAE),UAE (area),AE,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,sa-east-1,South America (São Paulo),São Paulo,BR,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+azure,australiacentral,Australia Central,Canberra,AU,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,australiaeast,Australia East,New South Wales (area),AU,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,australiasoutheast,Australia Southeast,Victoria (area),AU,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,austriaeast,Austria East,Vienna,AT,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,belgiumcentral,Belgium Central,Brussels,BE,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,brazilsouth,Brazil South,Sao Paulo State (area),BR,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,canadacentral,Canada Central,Toronto,CA,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,canadaeast,Canada East,Quebec (area),CA,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,centralindia,Central India,Pune,IN,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,centralus,Central US,Iowa (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,chilecentral,Chile Central,Santiago,CL,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,denmarkeast,Denmark East,Copenhagen,DK,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,eastasia,East Asia,Hong Kong,HK,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,eastus,East US,Virginia (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,eastus2,East US 2,Virginia (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,francecentral,France Central,Paris,FR,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,germanywestcentral,Germany West Central,Frankfurt,DE,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,indiasouthcentral,India South Central,Hyderabad,IN,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,indonesiacentral,Indonesia Central,Jakarta,ID,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,israelcentral,Israel Central,Israel (area),IL,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,italynorth,Italy North,Milan,IT,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,japaneast,Japan East,"Tokyo, Saitama",JP,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,japanwest,Japan West,Osaka,JP,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,koreacentral,Korea Central,Seoul,KR,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,koreasouth,Korea South,Busan,KR,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,malaysiawest,Malaysia West,Kuala Lumpur,MY,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,mexicocentral,Mexico Central,Querétaro State (area),MX,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,newzealandnorth,New Zealand North,Auckland,NZ,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,northcentralus,North Central US,Illinois (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,northeurope,North Europe,Ireland (area),IE,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,norwayeast,Norway East,Norway (area),NO,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,polandcentral,Poland Central,Warsaw,PL,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,qatarcentral,Qatar Central,Doha,QA,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,southafricanorth,South Africa North,Johannesburg,ZA,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,southcentralus,South Central US,Texas (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,southindia,South India,Chennai,IN,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,southeastasia,Southeast Asia,Singapore,SG,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,spaincentral,Spain Central,Madrid,ES,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,swedencentral,Sweden Central,Gävle,SE,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,switzerlandnorth,Switzerland North,Zurich,CH,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,taiwannorth,Taiwan North,Taipei,TW,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,uaenorth,UAE North,Dubai,AE,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,uksouth,UK South,London,GB,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,ukwest,UK West,Cardiff,GB,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westcentralus,West Central US,Wyoming (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westeurope,West Europe,Netherlands (area),NL,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westindia,West India,Mumbai,IN,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westus,West US,California (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westus2,West US 2,Washington (area),US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+azure,westus3,West US 3,Phoenix,US,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+gcp,africa-south1,Johannesburg,Johannesburg,ZA,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-east1,Changhua County,Changhua County (area),TW,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-east2,Hong Kong,Hong Kong,HK,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-northeast1,Tokyo,Tokyo,JP,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-northeast2,Osaka,Osaka,JP,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-northeast3,Seoul,Seoul,KR,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-south1,Mumbai,Mumbai,IN,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-south2,Delhi,Delhi,IN,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-southeast1,Singapore,Singapore,SG,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-southeast2,Jakarta,Jakarta,ID,https://cloud.google.com/compute/docs/regions-zones
+gcp,asia-southeast3,Bangkok,Bangkok,TH,https://cloud.google.com/compute/docs/regions-zones
+gcp,australia-southeast1,Sydney,Sydney,AU,https://cloud.google.com/compute/docs/regions-zones
+gcp,australia-southeast2,Melbourne,Melbourne,AU,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-central2,Warsaw,Warsaw,PL,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-north1,Hamina,Hamina,FI,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-north2,Stockholm,Stockholm,SE,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-southwest1,Madrid,Madrid,ES,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west1,St. Ghislain,St. Ghislain,BE,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west10,Berlin,Berlin,DE,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west12,Turin,Turin,IT,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west2,London,London,GB,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west3,Frankfurt,Frankfurt,DE,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west4,Eemshaven,Eemshaven,NL,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west6,Zurich,Zurich,CH,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west8,Milan,Milan,IT,https://cloud.google.com/compute/docs/regions-zones
+gcp,europe-west9,Paris,Paris,FR,https://cloud.google.com/compute/docs/regions-zones
+gcp,me-central1,Doha,Doha,QA,https://cloud.google.com/compute/docs/regions-zones
+gcp,me-central2,Dammam,Dammam,SA,https://cloud.google.com/compute/docs/regions-zones
+gcp,me-west1,Tel Aviv,Tel Aviv,IL,https://cloud.google.com/compute/docs/regions-zones
+gcp,northamerica-northeast1,Montréal,Montréal,CA,https://cloud.google.com/compute/docs/regions-zones
+gcp,northamerica-northeast2,Toronto,Toronto,CA,https://cloud.google.com/compute/docs/regions-zones
+gcp,northamerica-south1,Queretaro,Queretaro,MX,https://cloud.google.com/compute/docs/regions-zones
+gcp,southamerica-east1,Osasco,Osasco,BR,https://cloud.google.com/compute/docs/regions-zones
+gcp,southamerica-west1,Santiago,Santiago,CL,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-central1,Council Bluffs,Council Bluffs,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-east1,Moncks Corner,Moncks Corner,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-east4,Ashburn,Ashburn,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-east5,Columbus,Columbus,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-south1,Dallas,Dallas,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-west1,The Dalles,The Dalles,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-west2,Los Angeles,Los Angeles,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-west3,Salt Lake City,Salt Lake City,US,https://cloud.google.com/compute/docs/regions-zones
+gcp,us-west4,Las Vegas,Las Vegas,US,https://cloud.google.com/compute/docs/regions-zones
