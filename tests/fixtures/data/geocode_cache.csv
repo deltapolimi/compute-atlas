@@ -1,0 +1,8 @@
+query,latitude,longitude,precision,display_name,provider,retrieved_at
+"5420 Tulane Rd, Memphis, TN 38109, United States",35.000000,-90.000000,address,fixture,fixture,2026-12-16T00:00:00+00:00
+"5502 Spinks Rd, Abilene, TX 79601, United States",32.500000,-99.700000,address,fixture,fixture,2026-12-16T00:00:00+00:00
+Malaysia,4.000000,102.000000,country,fixture,fixture,2026-12-16T00:00:00+00:00
+United Kingdom,54.000000,-2.000000,country,fixture,fixture,2026-12-16T00:00:00+00:00
+"Milan, Italy",45.464000,9.190000,city,fixture,fixture,2026-12-16T00:00:00+00:00
+"Council Bluffs, United States",41.260000,-95.860000,city,fixture,fixture,2026-12-16T00:00:00+00:00
+"N. Virginia, United States",37.500000,-78.800000,area,fixture,fixture,2026-12-16T00:00:00+00:00
