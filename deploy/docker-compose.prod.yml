@@ -1,0 +1,28 @@
+services:
+  api:
+    ports: !reset []
+    environment:
+      # Only Caddy can reach the API, and Caddy replaces any X-Forwarded-For sent by clients.
+      FORWARDED_ALLOW_IPS: "*"
+
+  db:
+    ports: !reset []
+
+  caddy:
+    image: caddy:2-alpine
+    environment:
+      CA_DOMAIN: ${CA_DOMAIN:?set CA_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:
