@@ -129,17 +129,24 @@ def collect(engine: Engine) -> dict[str, Any]:
     }
 
 
+_FORMULA_START = ("=", "+", "-", "@", "\t", "\r")
+
+
+def safe_cell(value: Any) -> Any:
+    """Keep spreadsheet apps from running source text as a formula."""
+    if isinstance(value, list):
+        value = "; ".join(str(item) for item in value)
+    if isinstance(value, str) and value.startswith(_FORMULA_START):
+        return "'" + value
+    return value
+
+
 def _csv(rows: list[dict[str, Any]], columns: list[str]) -> str:
     buffer = io.StringIO()
     writer = csv.DictWriter(buffer, fieldnames=columns, extrasaction="ignore")
     writer.writeheader()
     for row in rows:
-        writer.writerow(
-            {
-                key: "; ".join(value) if isinstance(value, list) else value
-                for key, value in row.items()
-            }
-        )
+        writer.writerow({key: safe_cell(value) for key, value in row.items()})
     return buffer.getvalue()
 
 

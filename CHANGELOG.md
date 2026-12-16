@@ -23,4 +23,5 @@ Every addition to the project is recorded here.
   search and full exports. Every record includes its sources and last retrieval date.
 - Per-IP rate limit for anonymous clients and a token header for the frontend server.
 - Docker Compose setup (database, migrations, API, scheduled ETL).
+- CSV exports escape cells that a spreadsheet would read as a formula.
 - CI: lint, type checks, tests against PostgreSQL, image build; image published to GHCR on `main`.

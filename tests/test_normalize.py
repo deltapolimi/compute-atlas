@@ -57,3 +57,13 @@ def test_timeline_status() -> None:
     assert timeline_summary(rows, date(2024, 6, 1)) == ("under_construction", None)
     assert timeline_summary(rows, date(2023, 6, 1)) == ("planned", None)
     assert timeline_summary([], date(2026, 1, 1)) == (None, None)
+
+
+def test_export_cells_cannot_become_formulas() -> None:
+    from compute_atlas.exports import safe_cell
+
+    assert safe_cell("=HYPERLINK(1)") == "'=HYPERLINK(1)"
+    assert safe_cell("@SUM(A1)") == "'@SUM(A1)"
+    assert safe_cell(["-x", "y"]) == "'-x; y"
+    assert safe_cell(-90.5) == -90.5
+    assert safe_cell("Colossus 2") == "Colossus 2"
