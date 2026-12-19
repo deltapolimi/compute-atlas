@@ -1,0 +1,5 @@
+provider,region_code,region_name,city,country_code,source_url
+aws,us-east-1,US East (N. Virginia),N. Virginia (area),US,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+aws,eu-south-1,Europe (Milan),Milan,IT,https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+azure,italynorth,Italy North,Milan,IT,https://learn.microsoft.com/en-us/azure/reliability/regions-list
+gcp,us-central1,Council Bluffs,Council Bluffs,US,https://cloud.google.com/compute/docs/regions-zones
